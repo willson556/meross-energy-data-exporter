@@ -1,0 +1,7 @@
+services:
+  meross-exporter:
+    build: .
+    container_name: meross-exporter
+    restart: unless-stopped
+    env_file:
+      - .env
