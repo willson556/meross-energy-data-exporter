@@ -50,7 +50,5 @@ def load_config() -> AppConfig:
         ),
         home_name=_require_env("HOME_NAME"),
         room_name=_require_env("ROOM_NAME"),
-        poll_interval_seconds=int(
-            os.environ.get("POLL_INTERVAL_SECONDS", "300")
-        ),
+        poll_interval_seconds=int(os.environ.get("POLL_INTERVAL_SECONDS", "300")),
     )

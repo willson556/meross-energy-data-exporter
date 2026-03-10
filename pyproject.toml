@@ -14,7 +14,21 @@ dev = [
     "pytest>=8.0",
     "pytest-asyncio>=0.23",
     "python-dotenv>=1.0",
+    "black>=24.0",
+    "flake8>=7.0",
+    "Flake8-pyproject>=1.2",
+    "pre-commit>=3.0",
 ]
+
+[tool.black]
+line-length = 88
+target-version = ["py312"]
+
+[tool.flake8]
+max-line-length = 88
+# E203: whitespace before ':' — conflicts with black slice formatting
+# W503: line break before binary operator — conflicts with black
+extend-ignore = ["E203", "W503"]
 
 [project.scripts]
 meross-exporter = "meross_exporter.main:run"

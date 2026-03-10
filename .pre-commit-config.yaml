@@ -1,0 +1,13 @@
+repos:
+  - repo: https://github.com/psf/black
+    rev: 26.3.0
+    hooks:
+      - id: black
+        # reads [tool.black] from pyproject.toml
+
+  - repo: https://github.com/PyCQA/flake8
+    rev: 7.3.0
+    hooks:
+      - id: flake8
+        # reads [tool.flake8] from pyproject.toml via Flake8-pyproject
+        additional_dependencies: [Flake8-pyproject==1.2.4]

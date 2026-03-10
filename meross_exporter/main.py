@@ -9,9 +9,9 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-from meross_exporter.config import load_config
-from meross_exporter.influxdb_writer import InfluxDBWriter
-from meross_exporter.meross_client import MerossClient
+from meross_exporter.config import load_config  # noqa: E402
+from meross_exporter.influxdb_writer import InfluxDBWriter  # noqa: E402
+from meross_exporter.meross_client import MerossClient  # noqa: E402
 
 logging.basicConfig(
     level=logging.INFO,

@@ -71,9 +71,7 @@ class InfluxDBWriter:
                 points.append(point)
 
         self._write_api.write(bucket=self._config.bucket, record=points)
-        logger.debug(
-            "Wrote %d point(s) for %s", len(points), metrics.device_name
-        )
+        logger.debug("Wrote %d point(s) for %s", len(points), metrics.device_name)
 
     def close(self) -> None:
         if self._client:

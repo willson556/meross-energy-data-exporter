@@ -8,7 +8,6 @@ Run with:  uv run python -m pytest tests/test_meross_integration.py -v -s
 
 from __future__ import annotations
 
-import asyncio
 from pathlib import Path
 
 import pytest

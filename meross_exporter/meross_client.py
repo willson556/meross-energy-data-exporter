@@ -31,7 +31,9 @@ class MerossClient:
         self._first_reading_logged: set[str] = set()
 
     async def connect(self) -> None:
-        logger.info("Connecting to Meross cloud API at %s ...", self._config.api_base_url)
+        logger.info(
+            "Connecting to Meross cloud API at %s ...", self._config.api_base_url
+        )
         self._http_client = await MerossHttpClient.async_from_user_password(
             api_base_url=self._config.api_base_url,
             email=self._config.email,
