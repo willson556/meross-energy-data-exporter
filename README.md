@@ -44,8 +44,8 @@ POLL_INTERVAL_SECONDS=300
 ## Running with Docker
 
 ```bash
-docker-compose up --build -d
-docker-compose logs -f
+docker compose up --build -d
+docker compose logs -f
 ```
 
 The container restarts automatically unless explicitly stopped.

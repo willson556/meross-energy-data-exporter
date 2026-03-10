@@ -18,4 +18,4 @@ RUN uv sync --frozen --no-dev
 RUN useradd --create-home appuser
 USER appuser
 
-CMD ["uv", "run", "meross-exporter"]
+CMD ["/app/.venv/bin/meross-exporter"]
